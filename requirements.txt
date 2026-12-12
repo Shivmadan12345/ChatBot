@@ -1,0 +1,13 @@
+langchain
+langchain-community
+langgraph
+python-dotenv
+langchain-groq
+langchain-openai
+streamlit
+faiss-cpu
+langchain_google_genai
+pydantic-ai
+wikipedia
+pydantic-ai-slim[tavily]
+logfire
