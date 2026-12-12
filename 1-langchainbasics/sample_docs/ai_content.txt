@@ -1,0 +1,11 @@
+Artificial intelligence (AI) refers to systems and algorithms that
+
+perform tasks requiring human-like cognitive functions—such as learning,
+
+reasoning, perception, and language understanding—by analyzing data and 
+
+improving from experience. AI enables automation, decision support, and 
+
+new capabilities across industries, while raising important considerations 
+
+about ethics, bias, and governance.
